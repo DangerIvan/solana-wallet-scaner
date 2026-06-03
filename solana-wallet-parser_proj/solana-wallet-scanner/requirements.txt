@@ -1,0 +1,37 @@
+# Core async & HTTP
+aiohttp>=3.9.5
+asyncio-throttle>=1.0.2
+
+# Solana
+solders>=0.21.0
+solana>=0.34.3
+anchorpy>=0.20.1
+
+# Database
+sqlalchemy[asyncio]>=2.0.36
+asyncpg>=0.30.0
+alembic>=1.14.0
+
+# Cache
+redis[hiredis]>=5.2.0
+
+# Config & validation
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+
+# Logging & CLI
+structlog>=24.4.0
+click>=8.1.7
+rich>=13.9.0
+
+# Telegram
+aiogram>=3.15.0
+
+# Metrics (structure ready)
+prometheus-client>=0.21.0
+
+# Utilities
+python-dotenv>=1.0.1
+tenacity>=9.0.0
+orjson>=3.10.0
+base58>=2.1.1

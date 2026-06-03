@@ -1,0 +1,10 @@
+[project]
+name = "solana-wallet-scanner"
+version = "0.1.0"
+description = "Solana memecoin wallet parser and smart money scanner"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["config*", "core*", "models*", "schemas*", "services*", "monitors*", "telegram_bot*", "utils*", "cli*"]
